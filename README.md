@@ -10,7 +10,10 @@
 Surface:  
 👉 https://rallymean.netlify.app
 
-Deep:  
+Deep (Primary):  
+👉 http://abhrajj66reu5bibkjdcf6ixla7ycpj2cpkvmi4a7rxhddqu34xn24qd.onion/rallymean/
+
+Deep (Segfault):  
 👉 http://senpjoekkf4hlth6ej5lyqoizi62ois6u44zpd5vucuzo3w4sz4tw3qd.onion/rallymean/
 
 ---
